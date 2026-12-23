@@ -1,0 +1,6 @@
+name = input('Enter Name: ')
+age = input('Enter Age: ')
+gender = input('Enter Gender: ')
+print(f"Name: {name}")
+print(f"Age: {age}")
+print(f"Gender: {gender}")
